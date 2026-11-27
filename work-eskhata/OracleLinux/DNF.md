@@ -14,3 +14,21 @@
 | `list`                                   | Выводит списки доступных и установленных пакетов |
 | `search <слово>`                         | Ищет пакеты по ключевому слову в репозиториях    |
 | `info <пакет>`                           | Показывает подробную информацию о пакете         |
+
+
+## Актуализация репозиториев
+
+Обновить репозитории dnf:
+```bash
+sudo dnf update && sudo dnf upgrade
+```
+
+Включить базовый репозиторий Oracle : 
+```bash
+sudo dnf config-manager --enable ol8_baseos_latest
+``` 
+
+Установить в систему ovirt:
+```bash
+sudo dnf install -y oracle-ovirt-release-el8
+```

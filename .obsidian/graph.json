@@ -4,7 +4,7 @@
   "showTags": true,
   "showAttachments": false,
   "hideUnresolved": false,
-  "showOrphans": false,
+  "showOrphans": true,
   "collapse-color-groups": false,
   "colorGroups": [],
   "collapse-display": false,
@@ -17,6 +17,6 @@
   "repelStrength": 19.4717837614774,
   "linkStrength": 0.407640803465931,
   "linkDistance": 257,
-  "scale": 0.04231590268975899,
+  "scale": 0.04231590268975909,
   "close": false
 }
