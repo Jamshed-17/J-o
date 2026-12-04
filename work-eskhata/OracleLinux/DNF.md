@@ -32,3 +32,9 @@ sudo dnf config-manager --enable ol8_baseos_latest
 ```bash
 sudo dnf install -y oracle-ovirt-release-el8
 ```
+
+Расширить список доступных пакетов:
+```bash
+sudo dnf install -y oracle-epel-release-el8
+```
+
