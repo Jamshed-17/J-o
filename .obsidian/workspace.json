@@ -13,26 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "work-eskhata/OracleLinux/LVM.md",
+                "file": "work-eskhata/OracleLinux/Безопасность/Создание пользователей.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "LVM"
-            }
-          },
-          {
-            "id": "9b5253797b0a301e",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "work-eskhata/OracleLinux/Virtual/OLVM/Загрузка ISO, создание первой ВМ и qemu-guest-agent.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Загрузка ISO, создание первой ВМ и qemu-guest-agent"
+              "title": "Создание пользователей"
             }
           }
         ]
@@ -69,7 +55,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "dig",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -84,8 +70,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 403.5,
-    "collapsed": true
+    "width": 403.5
   },
   "right": {
     "id": "74f26509ea9f1fbc",
@@ -185,32 +170,32 @@
   },
   "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
-    "work-eskhata/Сети/Агрегация сетевых интерфейсов.md",
+    "work-eskhata/OracleLinux/Безопасность/Права доступа.md",
+    "work-eskhata/OracleLinux/Безопасность/SSH защита.md",
+    "work-eskhata/Сети/Инструментарий/Шпаргалка по сети.md",
+    "work-eskhata/Траблшутинг.md",
+    "work-eskhata/Сети/DNS.md",
+    "work-eskhata/Шпора по командам.md",
+    "work-eskhata/OracleLinux/Инструментарий/Навигация и манипуляция файлами в OL.md",
+    "work-eskhata/OracleLinux/Virtual/Инструкция по запуску KVM-хоста.md",
+    "work-eskhata/Сети/Порты и протоколы.md",
+    "work-eskhata/Сети/CIDR-нотация.md",
+    "work-eskhata/Сети/Белые и серые IP адреса.md",
+    "work-eskhata/Сети/IP адрес, маска подсети, шлюз.md",
     "work-eskhata/OracleLinux/Virtual/OLVM/Основные протоколы и типы хранилищ в OLVM.md",
+    "work-eskhata/OracleLinux/Virtual/OLVM/Общее хранилище (Storage Domain) и активация Data Center.md",
+    "work-eskhata/Сети/Bonding - Агрегация сетевых интерфейсов.md",
+    "work-eskhata/Сети/Стандарт IEEE 802.3ad.md",
+    "work-eskhata/OracleLinux/Journald и логи.md",
+    "work-eskhata/OracleLinux/LVM.md",
     "work-eskhata/OracleLinux/Virtual/Хранилище ВМ.md",
     "work-eskhata/OracleLinux/Virtual/Определения.md",
     "work-eskhata/OracleLinux/Virtual/Тонкие и толстые диски.md",
     "work-eskhata/OracleLinux/Virtual/OLVM/Загрузка ISO, создание первой ВМ и qemu-guest-agent.md",
-    "work-eskhata/OracleLinux/Journald и логи.md",
     "work-eskhata/OracleLinux/Безопасность/SELinux.md",
-    "work-eskhata/OracleLinux/Безопасность/SSH защита.md",
     "work-eskhata/OracleLinux/Безопасность/Firewalld.md",
     "work-eskhata/OracleLinux/Безопасность/Создание пользователей.md",
-    "work-eskhata/OracleLinux/Безопасность/Права доступа.md",
     "work-eskhata/OracleLinux/Безопасность/Решения по безопасности.md",
-    "work-eskhata/OracleLinux/Chronyd.md",
-    "work-eskhata/OracleLinux/SystemD.md",
-    "work-eskhata/OracleLinux/Virtual/Создание хоста.md",
-    "work-eskhata/Сети/Инструментарий/Шпаргалка по сети.md",
-    "work-eskhata/Сети/Порты и протоколы.md",
-    "work-eskhata/OracleLinux/Virtual/KVM.md",
-    "work-eskhata/OracleLinux/Virtual/OLVM/Общее хранилище (Storage Domain) и активация Data Center.md",
-    "Me/Резюме.md",
-    "college time/Old/КомпьютерныеСети/Сетевые протоколы.md",
-    "work-eskhata/OracleLinux/Virtual/OLVM/cloud-init.md",
-    "work-eskhata/OracleLinux/Virtual/OLVM/OLVM.md",
-    "work-eskhata/OracleLinux/Virtual/OLVM/Подключение нового диска к OLVM.md",
-    "work-eskhata/OracleLinux/Инструментарий/Команды vim.md",
     "work-eskhata/OracleLinux/Virtual/OLVM",
     "work-eskhata/OracleLinux/Virtual",
     "Pasted image 20261105101104.png",
