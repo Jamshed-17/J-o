@@ -28,6 +28,11 @@ sudo dnf update && sudo dnf upgrade
 sudo dnf config-manager --enable ol8_baseos_latest
 ``` 
 
+Включить доп репозитории Oracle : 
+```bash
+sudo dnf config-manager --enable ol8_appsteam oracle-epel-release-el8
+``` 
+
 Установить в систему ovirt:
 ```bash
 sudo dnf install -y oracle-ovirt-release-el8

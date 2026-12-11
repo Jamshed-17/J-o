@@ -8,17 +8,31 @@
         "type": "tabs",
         "children": [
           {
-            "id": "e7a7b303c61786dc",
+            "id": "b76dde0fba44901a",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "work-eskhata/OracleLinux/Безопасность/Создание пользователей.md",
+                "file": "work-eskhata/Мониторинг/Идеи для улучшения мониторинга.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Создание пользователей"
+              "title": "Идеи для улучшения мониторинга"
+            }
+          },
+          {
+            "id": "e9d41da35f3d217f",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "work-eskhata/Мониторинг/Список для изучения.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Список для изучения"
             }
           }
         ]
@@ -168,34 +182,35 @@
       "homepage:Open homepage": false
     }
   },
-  "active": "e7a7b303c61786dc",
+  "active": "b76dde0fba44901a",
   "lastOpenFiles": [
-    "work-eskhata/OracleLinux/Безопасность/Права доступа.md",
-    "work-eskhata/OracleLinux/Безопасность/SSH защита.md",
+    "work-eskhata/Мониторинг/Список для изучения.md",
+    "work-eskhata/Мониторинг/Grafana.md",
+    "work-eskhata/Мониторинг/Идеи для улучшения мониторинга.md",
+    "work-eskhata/Мониторинг/Zabbix.md",
+    "work-eskhata/Без названия.md",
+    "work-eskhata/Мониторинг",
+    "work-eskhata/OracleLinux/Virtual/Клонирование хоста.md",
+    "work-eskhata/OracleLinux/OL база.md",
+    "work-eskhata/OracleLinux/Virtual/Инструкция по запуску KVM-хоста.md",
+    "work-eskhata/OracleLinux/DNF.md",
+    "work-eskhata/OracleLinux/Journald и логи.md",
+    "work-eskhata/Сети/IP - 169.254.x.x.md",
+    "work-eskhata/Сети/CIDR-нотация.md",
+    "work-eskhata/OracleLinux/Инструментарий/Команды vim.md",
+    "work-eskhata/Сети/Bonding - Агрегация сетевых интерфейсов.md",
+    "work-eskhata/Сети/Порты и протоколы.md",
     "work-eskhata/Сети/Инструментарий/Шпаргалка по сети.md",
-    "work-eskhata/Траблшутинг.md",
-    "work-eskhata/Сети/DNS.md",
+    "work-eskhata/Сети/IP адрес, маска подсети, шлюз.md",
+    "work-eskhata/Сети/Белые и серые IP адреса.md",
+    "work-eskhata/Сети/route.md",
+    "work-eskhata/Сети/TCP IP.md",
     "work-eskhata/Шпора по командам.md",
     "work-eskhata/OracleLinux/Инструментарий/Навигация и манипуляция файлами в OL.md",
-    "work-eskhata/OracleLinux/Virtual/Инструкция по запуску KVM-хоста.md",
-    "work-eskhata/Сети/Порты и протоколы.md",
-    "work-eskhata/Сети/CIDR-нотация.md",
-    "work-eskhata/Сети/Белые и серые IP адреса.md",
-    "work-eskhata/Сети/IP адрес, маска подсети, шлюз.md",
-    "work-eskhata/OracleLinux/Virtual/OLVM/Основные протоколы и типы хранилищ в OLVM.md",
-    "work-eskhata/OracleLinux/Virtual/OLVM/Общее хранилище (Storage Domain) и активация Data Center.md",
-    "work-eskhata/Сети/Bonding - Агрегация сетевых интерфейсов.md",
-    "work-eskhata/Сети/Стандарт IEEE 802.3ad.md",
-    "work-eskhata/OracleLinux/Journald и логи.md",
-    "work-eskhata/OracleLinux/LVM.md",
-    "work-eskhata/OracleLinux/Virtual/Хранилище ВМ.md",
-    "work-eskhata/OracleLinux/Virtual/Определения.md",
-    "work-eskhata/OracleLinux/Virtual/Тонкие и толстые диски.md",
-    "work-eskhata/OracleLinux/Virtual/OLVM/Загрузка ISO, создание первой ВМ и qemu-guest-agent.md",
-    "work-eskhata/OracleLinux/Безопасность/SELinux.md",
-    "work-eskhata/OracleLinux/Безопасность/Firewalld.md",
-    "work-eskhata/OracleLinux/Безопасность/Создание пользователей.md",
-    "work-eskhata/OracleLinux/Безопасность/Решения по безопасности.md",
+    "work-eskhata/Траблшутинг.md",
+    "work-eskhata/Процессинг/Транзакции.md",
+    "work-eskhata/Процессинг/HSM.md",
+    "work-eskhata/Процессинг/NFC карты.md",
     "work-eskhata/OracleLinux/Virtual/OLVM",
     "work-eskhata/OracleLinux/Virtual",
     "Pasted image 20261105101104.png",
@@ -208,7 +223,6 @@
     "work-eskhata/Сети",
     "work-eskhata/OracleLinux",
     "work-eskhata/Процессинг/Без названия.base",
-    "work-eskhata/Процессинг",
     "college time/Old/Pasted image 20260419191459.png",
     "college time/Old/Pasted image 20260419191444.png",
     "Диплом/ТЗ/photo_2026-01-17_06-28-52.jpg",
